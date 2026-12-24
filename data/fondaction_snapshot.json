@@ -1,11 +1,11 @@
 {
  "source": "Sources web gratuites (FRED, Yahoo Finance, Banque du Canada, StatCan)",
- "date": "2026-12-23",
- "generated_utc": "2026-12-23 17:56 UTC",
+ "date": "2026-12-24",
+ "generated_utc": "2026-12-24 02:47 UTC",
  "stats": {
   "total": 103,
   "manual": 15,
-  "stale": 3
+  "stale": 2
  },
  "score": [
   {
@@ -21,14 +21,14 @@
   },
   {
    "cat": "Signaux Tactiques",
-   "score": 58,
+   "score": 61,
    "trend": "→",
-   "vert": 6,
-   "jaune": 9,
+   "vert": 7,
+   "jaune": 8,
    "rouge": 3,
    "color": "#F59E0B",
-   "prev_score": 64,
-   "prev_date": "2026-12-23 02:38 UTC"
+   "prev_score": 58,
+   "prev_date": "2026-12-23 17:56 UTC"
   },
   {
    "cat": "Thèses Clés",
@@ -240,18 +240,18 @@
    },
    {
     "ind": "Earnings Yield S&P 500",
-    "val": "4.507",
+    "val": "4.488",
     "seuil": ">5%",
     "signal": "Jaune",
     "tend": "→",
     "note": "100 / P/E trailing du S&P 500",
-    "src": "Yahoo SPY P/E trailing · au 2026-12-23",
-    "num": 4.507452215822942,
-    "asof": "2026-12-23",
+    "src": "Yahoo SPY P/E trailing · au 2026-12-24",
+    "num": 4.488365595331202,
+    "asof": "2026-12-24",
     "chg": {
      "dir": "down",
-     "prev": "4.524",
-     "prev_num": 4.523720535764127,
+     "prev": "4.507",
+     "prev_num": 4.507452215822942,
      "prev_asof": "2026-12-23"
     }
    },
@@ -269,18 +269,18 @@
    },
    {
     "ind": "Performance S&P 500 (YTD%)",
-    "val": "7.303",
+    "val": "7.785",
     "seuil": ">0%",
     "signal": "Vert",
     "tend": "↑",
     "note": "S&P 500, rendement YTD",
-    "src": "Yahoo ^GSPC · au 2026-12-23",
-    "num": 7.302755916295367,
-    "asof": "2026-12-23",
+    "src": "Yahoo ^GSPC · au 2026-12-24",
+    "num": 7.7852595340917485,
+    "asof": "2026-12-24",
     "chg": {
      "dir": "up",
-     "prev": "6.903",
-     "prev_num": 6.903364607680218,
+     "prev": "7.303",
+     "prev_num": 7.302755916295367,
      "prev_asof": "2026-12-23"
     }
    }
@@ -467,9 +467,9 @@
     "cible": ">2.5%",
     "signal": "Rouge",
     "impl": "0.257 vs 2",
-    "src": "1/P/E FY1 SPYM - 10 ans (FRED DGS10) · au 2026-12-21",
+    "src": "1/P/E FY1 SPYM - 10 ans (FRED DGS10) · au 2026-12-22",
     "num": 0.2570448548812667,
-    "asof": "2026-12-21",
+    "asof": "2026-12-22",
     "chg": {
      "dir": "down",
      "prev": "0.297",
@@ -481,69 +481,69 @@
   "MOMENTUM ETF": [
    {
     "ind": "Momentum Small Cap (IWM) 1M%",
-    "val": "-0.139",
-    "comp": "9.107",
+    "val": "-0.379",
+    "comp": "9.55",
     "cible": ">+2%",
     "signal": "Jaune",
-    "impl": "-0.139 vs 9.107",
-    "src": "Yahoo IWM · au 2026-12-23",
-    "num": -0.13939671377953822,
-    "asof": "2026-12-23",
+    "impl": "-0.379 vs 9.55",
+    "src": "Yahoo IWM · au 2026-12-24",
+    "num": -0.37862081870897457,
+    "asof": "2026-12-24",
     "chg": {
      "dir": "down",
-     "prev": "0.575",
-     "prev_num": 0.5747232568614757,
+     "prev": "-0.139",
+     "prev_num": -0.13939671377953822,
      "prev_asof": "2026-12-23"
     }
    },
    {
     "ind": "Momentum Value (IVE) 1M%",
-    "val": "0.692",
-    "comp": "12.56",
+    "val": "0.367",
+    "comp": "12.78",
     "cible": ">+2%",
     "signal": "Jaune",
-    "impl": "0.692 vs 12.56",
-    "src": "Yahoo IVE · au 2026-12-23",
-    "num": 0.6917756126229468,
-    "asof": "2026-12-23",
+    "impl": "0.367 vs 12.78",
+    "src": "Yahoo IVE · au 2026-12-24",
+    "num": 0.36667312786715645,
+    "asof": "2026-12-24",
     "chg": {
-     "dir": "up",
-     "prev": "0.07",
-     "prev_num": 0.06963261218346783,
+     "dir": "down",
+     "prev": "0.692",
+     "prev_num": 0.6917756126229468,
      "prev_asof": "2026-12-23"
     }
    },
    {
     "ind": "Momentum EM (EEM) 1M%",
-    "val": "1.154",
-    "comp": "5.36",
+    "val": "2.375",
+    "comp": "6.086",
     "cible": ">+2%",
-    "signal": "Jaune",
-    "impl": "1.154 vs 5.36",
-    "src": "Yahoo EEM · au 2026-12-23",
-    "num": 1.1540820127530882,
-    "asof": "2026-12-23",
+    "signal": "Vert",
+    "impl": "2.375 vs 6.086",
+    "src": "Yahoo EEM · au 2026-12-24",
+    "num": 2.375395083573606,
+    "asof": "2026-12-24",
     "chg": {
-     "dir": "down",
-     "prev": "2.925",
-     "prev_num": 2.924952257270519,
+     "dir": "up",
+     "prev": "1.154",
+     "prev_num": 1.1540820127530882,
      "prev_asof": "2026-12-23"
     }
    },
    {
     "ind": "Momentum Commodities (DBC) 1M%",
-    "val": "-2.222",
-    "comp": "26.95",
+    "val": "-2.836",
+    "comp": "27.19",
     "cible": ">+2%",
     "signal": "Rouge",
-    "impl": "-2.222 vs 26.95",
-    "src": "Yahoo DBC · au 2026-12-23",
-    "num": -2.221841000714775,
-    "asof": "2026-12-23",
+    "impl": "-2.836 vs 27.19",
+    "src": "Yahoo DBC · au 2026-12-24",
+    "num": -2.8356676143676096,
+    "asof": "2026-12-24",
     "chg": {
      "dir": "down",
-     "prev": "-1.963",
-     "prev_num": -1.9634915214971627,
+     "prev": "-2.222",
+     "prev_num": -2.221841000714775,
      "prev_asof": "2026-12-23"
     }
    }
@@ -585,18 +585,18 @@
    },
    {
     "ind": "Performance dette EM (EMB YTD)",
-    "val": "-1.514",
-    "comp": "-1.687",
+    "val": "-1.41",
+    "comp": "-1.481",
     "cible": ">0% YTD",
     "signal": "Rouge",
-    "impl": "-1.514 vs -1.687",
-    "src": "Yahoo EMB · au 2026-12-23",
-    "num": -1.5138204809146405,
-    "asof": "2026-12-23",
+    "impl": "-1.41 vs -1.481",
+    "src": "Yahoo EMB · au 2026-12-24",
+    "num": -1.4096705686081679,
+    "asof": "2026-12-24",
     "chg": {
      "dir": "up",
-     "prev": "-1.673",
-     "prev_num": -1.672780413727415,
+     "prev": "-1.514",
+     "prev_num": -1.5138204809146405,
      "prev_asof": "2026-12-23"
     }
    },
@@ -621,69 +621,69 @@
   "MOMENTUM": [
    {
     "ind": "RSI S&P 500 (14 jours)",
-    "val": "53.97",
-    "comp": "49.12",
+    "val": "55.25",
+    "comp": "49.93",
     "cible": "30-70",
     "signal": "Vert",
-    "impl": "53.97 vs 49.12",
-    "src": "Calculé (Yahoo ^GSPC) · au 2026-12-23",
-    "num": 53.97421353269328,
-    "asof": "2026-12-23",
+    "impl": "55.25 vs 49.93",
+    "src": "Calculé (Yahoo ^GSPC) · au 2026-12-24",
+    "num": 55.24987075884587,
+    "asof": "2026-12-24",
     "chg": {
      "dir": "up",
-     "prev": "52.69",
-     "prev_num": 52.689029717118125,
+     "prev": "53.97",
+     "prev_num": 53.97421353269328,
      "prev_asof": "2026-12-23"
     }
    },
    {
     "ind": "S&P 500 vs MA 200 jours",
-    "val": "-0.833",
-    "comp": "-0.747",
+    "val": "-0.44",
+    "comp": "-0.203",
     "cible": ">0%",
     "signal": "Jaune",
-    "impl": "-0.833 vs -0.747",
-    "src": "Calculé (Yahoo ^GSPC) · au 2026-12-23",
-    "num": -0.8334983553950126,
-    "asof": "2026-12-23",
+    "impl": "-0.44 vs -0.203",
+    "src": "Calculé (Yahoo ^GSPC) · au 2026-12-24",
+    "num": -0.4395903812055235,
+    "asof": "2026-12-24",
     "chg": {
      "dir": "up",
-     "prev": "-1.199",
-     "prev_num": -1.1987088050972816,
+     "prev": "-0.833",
+     "prev_num": -0.8334983553950126,
      "prev_asof": "2026-12-23"
     }
    },
    {
     "ind": "VIX",
-    "val": "16.14",
-    "comp": "-38.77",
+    "val": "15.68",
+    "comp": "-44.57",
     "cible": "<20",
     "signal": "Vert",
-    "impl": "16.14 vs -38.77",
-    "src": "Yahoo ^VIX · au 2026-12-23",
-    "num": 16.139999389648438,
-    "asof": "2026-12-23",
+    "impl": "15.68 vs -44.57",
+    "src": "Yahoo ^VIX · au 2026-12-24",
+    "num": 15.680000305175781,
+    "asof": "2026-12-24",
     "chg": {
-     "dir": "down",
-     "prev": "17.00",
-     "prev_num": 17.0,
-     "prev_asof": "2026-12-22"
+     "dir": "flat",
+     "prev": "15.68",
+     "prev_num": 15.680000305175781,
+     "prev_asof": "2026-12-23"
     }
    },
    {
     "ind": "Breadth: RSP vs SPY (+50, proxy)",
-    "val": "55.72",
-    "comp": "-1.079",
+    "val": "55.67",
+    "comp": "-2.284",
     "cible": ">60",
     "signal": "Jaune",
-    "impl": "55.72 vs -1.079",
-    "src": "Yahoo RSP - SPY · au 2026-12-23",
-    "num": 55.72196150922903,
-    "asof": "2026-12-23",
+    "impl": "55.67 vs -2.284",
+    "src": "Yahoo RSP - SPY · au 2026-12-24",
+    "num": 55.671788542285114,
+    "asof": "2026-12-24",
     "chg": {
-     "dir": "up",
-     "prev": "55.44",
-     "prev_num": 55.43724032247606,
+     "dir": "down",
+     "prev": "55.72",
+     "prev_num": 55.72196150922903,
      "prev_asof": "2026-12-23"
     }
    }
@@ -693,17 +693,17 @@
   "IA - COUCHE 1: ÉNERGIE": [
    {
     "ind": "Utilities US (XLU YTD%)",
-    "val": "4.445",
+    "val": "4.517",
     "cible": ">10%",
     "statut": "Rouge",
     "note": "",
-    "src": "Yahoo XLU · au 2026-12-23",
-    "num": 4.4445946660596425,
-    "asof": "2026-12-23",
+    "src": "Yahoo XLU · au 2026-12-24",
+    "num": 4.5169217751596324,
+    "asof": "2026-12-24",
     "chg": {
      "dir": "up",
-     "prev": "3.287",
-     "prev_num": 3.2873149342512287,
+     "prev": "4.445",
+     "prev_num": 4.4445946660596425,
      "prev_asof": "2026-12-23"
     }
    },
@@ -720,18 +720,18 @@
    },
    {
     "ind": "Prix gaz naturel Henry Hub",
-    "val": "3.159",
+    "val": "3.146",
     "cible": ">$3.50/MMBtu",
     "statut": "Jaune",
     "note": "",
-    "src": "Yahoo NG=F · au 2026-12-23",
-    "num": 3.1589999198913574,
-    "asof": "2026-12-23",
+    "src": "Yahoo NG=F · au 2026-12-24",
+    "num": 3.1459999084472656,
+    "asof": "2026-12-24",
     "chg": {
-     "dir": "down",
-     "prev": "3.579",
-     "prev_num": 3.5789999961853027,
-     "prev_asof": "2026-12-22"
+     "dir": "flat",
+     "prev": "3.146",
+     "prev_num": 3.1459999084472656,
+     "prev_asof": "2026-12-23"
     }
    }
   ],
@@ -742,9 +742,9 @@
     "cible": ">20%",
     "statut": "Vert",
     "note": "",
-    "src": "Yahoo NVDA (trimestre, a/a) · au 2026-12-23",
+    "src": "Yahoo NVDA (trimestre, a/a) · au 2026-12-24",
     "num": 103.2,
-    "asof": "2026-12-23",
+    "asof": "2026-12-24",
     "chg": {
      "dir": "down",
      "prev": "105.9",
@@ -754,17 +754,17 @@
    },
    {
     "ind": "Performance SOX Index (semi) YTD%",
-    "val": "36.54",
+    "val": "38.80",
     "cible": ">0%",
     "statut": "Vert",
     "note": "",
-    "src": "Yahoo ^SOX · au 2026-12-23",
-    "num": 36.5423041792331,
-    "asof": "2026-12-23",
+    "src": "Yahoo ^SOX · au 2026-12-24",
+    "num": 38.79831107281344,
+    "asof": "2026-12-24",
     "chg": {
      "dir": "up",
-     "prev": "36.42",
-     "prev_num": 36.417585523481264,
+     "prev": "36.54",
+     "prev_num": 36.5423041792331,
      "prev_asof": "2026-12-23"
     }
    }
@@ -772,33 +772,33 @@
   "IA - COUCHE 3: INFRASTRUCTURE": [
    {
     "ind": "Perf. hyperscalers (AMZN/GOOG/MSFT/META YTD%)",
-    "val": "3.863",
+    "val": "4.248",
     "cible": ">+10% YTD",
     "statut": "Jaune",
     "note": "",
-    "src": "Yahoo AMZN/GOOG/MSFT/META · au 2026-12-23",
-    "num": 3.8633273731156215,
-    "asof": "2026-12-23",
+    "src": "Yahoo AMZN/GOOG/MSFT/META · au 2026-12-24",
+    "num": 4.248382917273039,
+    "asof": "2026-12-24",
     "chg": {
      "dir": "up",
-     "prev": "3.406",
-     "prev_num": 3.405841485552788,
+     "prev": "3.863",
+     "prev_num": 3.8633273731156215,
      "prev_asof": "2026-12-23"
     }
    },
    {
     "ind": "Performance Vertiv/Quanta/EQIX",
-    "val": "36.78",
+    "val": "37.12",
     "cible": ">+10% YTD",
     "statut": "Vert",
     "note": "",
-    "src": "Yahoo VRT/PWR/EQIX · au 2026-12-23",
-    "num": 36.77625215354377,
-    "asof": "2026-12-23",
+    "src": "Yahoo VRT/PWR/EQIX · au 2026-12-24",
+    "num": 37.12297614818089,
+    "asof": "2026-12-24",
     "chg": {
-     "dir": "down",
-     "prev": "39.40",
-     "prev_num": 39.39578310793505,
+     "dir": "up",
+     "prev": "36.78",
+     "prev_num": 36.77625215354377,
      "prev_asof": "2026-12-23"
     }
    }
@@ -806,17 +806,17 @@
   "IA - COUCHE 5: APPLICATIONS": [
    {
     "ind": "Performance Cloud ETF (WCLD YTD%)",
-    "val": "21.05",
+    "val": "21.94",
     "cible": ">+10% YTD",
     "statut": "Vert",
     "note": "",
-    "src": "Yahoo WCLD · au 2026-12-23",
-    "num": 21.051137103451524,
-    "asof": "2026-12-23",
+    "src": "Yahoo WCLD · au 2026-12-24",
+    "num": 21.936591469220758,
+    "asof": "2026-12-24",
     "chg": {
-     "dir": "down",
-     "prev": "22.05",
-     "prev_num": 22.05084716029497,
+     "dir": "up",
+     "prev": "21.05",
+     "prev_num": 21.051137103451524,
      "prev_asof": "2026-12-23"
     }
    }
@@ -824,49 +824,49 @@
   "GREAT BROADENING": [
    {
     "ind": "Performance relative RTY vs SPX (YTD)",
-    "val": "0.545",
+    "val": "0.55",
     "cible": ">0%",
     "statut": "Vert",
     "note": "",
-    "src": "Yahoo ^RUT - ^GSPC · au 2026-12-23",
-    "num": 0.5453516251596291,
-    "asof": "2026-12-23",
+    "src": "Yahoo ^RUT - ^GSPC · au 2026-12-24",
+    "num": 0.5498485227134253,
+    "asof": "2026-12-24",
     "chg": {
-     "dir": "down",
-     "prev": "0.952",
-     "prev_num": 0.9517369017479238,
+     "dir": "up",
+     "prev": "0.545",
+     "prev_num": 0.5453516251596291,
      "prev_asof": "2026-12-23"
     }
    },
    {
     "ind": "Breadth: RSP vs SPY (+50, proxy)",
-    "val": "55.72",
+    "val": "55.67",
     "cible": ">53 (proxy)",
     "statut": "Vert",
     "note": "",
-    "src": "Yahoo RSP - SPY · au 2026-12-23",
-    "num": 55.72196150922903,
-    "asof": "2026-12-23",
+    "src": "Yahoo RSP - SPY · au 2026-12-24",
+    "num": 55.671788542285114,
+    "asof": "2026-12-24",
     "chg": {
-     "dir": "up",
-     "prev": "55.44",
-     "prev_num": 55.43724032247606,
+     "dir": "down",
+     "prev": "55.72",
+     "prev_num": 55.72196150922903,
      "prev_asof": "2026-12-23"
     }
    },
    {
     "ind": "Performance S&P Equal Weight vs Cap Weight",
-    "val": "5.722",
+    "val": "5.672",
     "cible": ">0%",
     "statut": "Vert",
     "note": "",
-    "src": "Yahoo RSP - SPY · au 2026-12-23",
-    "num": 5.721961509229034,
-    "asof": "2026-12-23",
+    "src": "Yahoo RSP - SPY · au 2026-12-24",
+    "num": 5.671788542285116,
+    "asof": "2026-12-24",
     "chg": {
-     "dir": "up",
-     "prev": "5.437",
-     "prev_num": 5.4372403224760575,
+     "dir": "down",
+     "prev": "5.722",
+     "prev_num": 5.721961509229034,
      "prev_asof": "2026-12-23"
     }
    }
@@ -874,34 +874,34 @@
   "COMMODITÉS - RARETÉ": [
    {
     "ind": "Prix cuivre ($/tonne, COMEX)",
-    "val": "12 065",
+    "val": "12 113",
     "cible": ">$9,500/t",
     "statut": "Vert",
     "note": "",
-    "src": "Yahoo HG=F x 2204.62 · au 2026-12-23",
-    "num": 12064.782613601685,
-    "asof": "2026-12-23",
+    "src": "Yahoo HG=F x 2204.62 · au 2026-12-24",
+    "num": 12113.28494321823,
+    "asof": "2026-12-24",
     "chg": {
-     "dir": "up",
-     "prev": "11 880",
-     "prev_num": 11879.595340957641,
-     "prev_asof": "2026-12-22"
+     "dir": "flat",
+     "prev": "12 113",
+     "prev_num": 12113.28494321823,
+     "prev_asof": "2026-12-23"
     }
    },
    {
     "ind": "Prix argent ($/oz)",
-    "val": "41.94",
+    "val": "42.17",
     "cible": ">$50/oz",
     "statut": "Jaune",
     "note": "",
-    "src": "Yahoo SI=F · au 2026-12-23",
-    "num": 41.935001373291016,
-    "asof": "2026-12-23",
+    "src": "Yahoo SI=F · au 2026-12-24",
+    "num": 42.17499923706055,
+    "asof": "2026-12-24",
     "chg": {
-     "dir": "up",
-     "prev": "40.98",
-     "prev_num": 40.97700119018555,
-     "prev_asof": "2026-12-22"
+     "dir": "flat",
+     "prev": "42.17",
+     "prev_num": 42.17499923706055,
+     "prev_asof": "2026-12-23"
     }
    },
    {
@@ -917,17 +917,17 @@
    },
    {
     "ind": "Mines diversifiées (PICK YTD)",
-    "val": "-1.423",
+    "val": "-2.579",
     "cible": ">+10% YTD",
     "statut": "Rouge",
     "note": "",
-    "src": "Yahoo PICK · au 2026-12-23",
-    "num": -1.4230491986771177,
-    "asof": "2026-12-23",
+    "src": "Yahoo PICK · au 2026-12-24",
+    "num": -2.5790224494182334,
+    "asof": "2026-12-24",
     "chg": {
-     "dir": "up",
-     "prev": "-2.32",
-     "prev_num": -2.319929584644742,
+     "dir": "down",
+     "prev": "-1.423",
+     "prev_num": -1.4230491986771177,
      "prev_asof": "2026-12-23"
     }
    }
@@ -935,33 +935,33 @@
   "STIMULUS FISCAL US": [
    {
     "ind": "Performance small caps US (IWM YTD)",
-    "val": "9.107",
+    "val": "9.55",
     "cible": ">+10% YTD",
     "statut": "Jaune",
     "note": "",
-    "src": "Yahoo IWM · au 2026-12-23",
-    "num": 9.106797617933161,
-    "asof": "2026-12-23",
+    "src": "Yahoo IWM · au 2026-12-24",
+    "num": 9.55030583849914,
+    "asof": "2026-12-24",
     "chg": {
-     "dir": "down",
-     "prev": "9.887",
-     "prev_num": 9.887045565070762,
+     "dir": "up",
+     "prev": "9.107",
+     "prev_num": 9.106797617933161,
      "prev_asof": "2026-12-23"
     }
    },
    {
     "ind": "Performance industrielles US (XLI YTD)",
-    "val": "9.282",
+    "val": "9.899",
     "cible": ">+10% YTD",
     "statut": "Jaune",
     "note": "",
-    "src": "Yahoo XLI · au 2026-12-23",
-    "num": 9.28242003343096,
-    "asof": "2026-12-23",
+    "src": "Yahoo XLI · au 2026-12-24",
+    "num": 9.89864367133002,
+    "asof": "2026-12-24",
     "chg": {
      "dir": "up",
-     "prev": "8.712",
-     "prev_num": 8.712096078561471,
+     "prev": "9.282",
+     "prev_num": 9.28242003343096,
      "prev_asof": "2026-12-23"
     }
    },
@@ -982,47 +982,47 @@
     "cible": "<4.50%",
     "statut": "Rouge",
     "note": "",
-    "src": "FRED DGS10 · au 2026-12-21",
+    "src": "FRED DGS10 · au 2026-12-22",
     "num": 5.02,
-    "asof": "2026-12-21",
+    "asof": "2026-12-22",
     "chg": {
-     "dir": "up",
-     "prev": "4.98",
-     "prev_num": 4.98,
-     "prev_asof": "2026-12-18"
+     "dir": "flat",
+     "prev": "5.02",
+     "prev_num": 5.02,
+     "prev_asof": "2026-12-21"
     }
    }
   ],
   "SANTÉ / BIOTECH": [
    {
     "ind": "Performance XBI (Biotech ETF)",
-    "val": "27.60",
+    "val": "29.00",
     "cible": ">+10% YTD",
     "statut": "Vert",
     "note": "",
-    "src": "Yahoo XBI · au 2026-12-23",
-    "num": 27.59991020883461,
-    "asof": "2026-12-23",
+    "src": "Yahoo XBI · au 2026-12-24",
+    "num": 29.0037364549125,
+    "asof": "2026-12-24",
     "chg": {
-     "dir": "down",
-     "prev": "29.81",
-     "prev_num": 29.808261789349523,
+     "dir": "up",
+     "prev": "27.60",
+     "prev_num": 27.59991020883461,
      "prev_asof": "2026-12-23"
     }
    },
    {
     "ind": "Biotech large cap (IBB YTD, proxy FDA)",
-    "val": "30.40",
+    "val": "31.43",
     "cible": ">+5% YTD",
     "statut": "Vert",
     "note": "",
-    "src": "Yahoo IBB · au 2026-12-23",
-    "num": 30.40409590780495,
-    "asof": "2026-12-23",
+    "src": "Yahoo IBB · au 2026-12-24",
+    "num": 31.43376255464876,
+    "asof": "2026-12-24",
     "chg": {
-     "dir": "down",
-     "prev": "31.14",
-     "prev_num": 31.142951630450444,
+     "dir": "up",
+     "prev": "30.40",
+     "prev_num": 30.40409590780495,
      "prev_asof": "2026-12-23"
     }
    }
@@ -1068,14 +1068,14 @@
     "seuil": ">2.5%",
     "signal": "Vert",
     "comm": "Anticipations long terme",
-    "src": "FRED T5YIFR · au 2026-12-22",
+    "src": "FRED T5YIFR · au 2026-12-23",
     "num": 2.16,
-    "asof": "2026-12-22",
+    "asof": "2026-12-23",
     "chg": {
-     "dir": "down",
-     "prev": "2.17",
-     "prev_num": 2.17,
-     "prev_asof": "2026-12-21"
+     "dir": "flat",
+     "prev": "2.16",
+     "prev_num": 2.16,
+     "prev_asof": "2026-12-22"
     }
    },
    {
@@ -1102,30 +1102,30 @@
     "seuil": ">5.0%",
     "signal": "Rouge",
     "comm": "Bond vigilantes",
-    "src": "FRED DGS10 · au 2026-12-21",
+    "src": "FRED DGS10 · au 2026-12-22",
     "num": 5.02,
-    "asof": "2026-12-21",
+    "asof": "2026-12-22",
     "chg": {
-     "dir": "up",
-     "prev": "4.98",
-     "prev_num": 4.98,
-     "prev_asof": "2026-12-18"
+     "dir": "flat",
+     "prev": "5.02",
+     "prev_num": 5.02,
+     "prev_asof": "2026-12-21"
     }
    },
    {
     "ind": "Rendement 2 ans US",
-    "val": "4.86",
+    "val": "4.85",
     "seuil": ">5.0%",
     "signal": "Jaune",
     "comm": "Attentes Fed",
-    "src": "FRED DGS2 · au 2026-12-21",
-    "num": 4.86,
-    "asof": "2026-12-21",
+    "src": "FRED DGS2 · au 2026-12-22",
+    "num": 4.85,
+    "asof": "2026-12-22",
     "chg": {
-     "dir": "up",
-     "prev": "4.81",
-     "prev_num": 4.81,
-     "prev_asof": "2026-12-18"
+     "dir": "down",
+     "prev": "4.86",
+     "prev_num": 4.86,
+     "prev_asof": "2026-12-21"
     }
    },
    {
@@ -1134,30 +1134,30 @@
     "seuil": "<-50bps",
     "signal": "Vert",
     "comm": "Inversion = risque récession",
-    "src": "FRED T10Y2Y · au 2026-12-22",
+    "src": "FRED T10Y2Y · au 2026-12-23",
     "num": 17.0,
-    "asof": "2026-12-22",
+    "asof": "2026-12-23",
     "chg": {
-     "dir": "up",
-     "prev": "16.00",
-     "prev_num": 16.0,
-     "prev_asof": "2026-12-21"
+     "dir": "flat",
+     "prev": "17.00",
+     "prev_num": 17.0,
+     "prev_asof": "2026-12-22"
     }
    },
    {
     "ind": "Rendement réel 10Y TIPS",
-    "val": "2.87",
+    "val": "2.86",
     "seuil": ">2.5%",
     "signal": "Rouge",
     "comm": "Coût réel du capital",
-    "src": "FRED DFII10 · au 2026-12-21",
-    "num": 2.87,
-    "asof": "2026-12-21",
+    "src": "FRED DFII10 · au 2026-12-22",
+    "num": 2.86,
+    "asof": "2026-12-22",
     "chg": {
-     "dir": "up",
-     "prev": "2.84",
-     "prev_num": 2.84,
-     "prev_asof": "2026-12-18"
+     "dir": "down",
+     "prev": "2.87",
+     "prev_num": 2.87,
+     "prev_asof": "2026-12-21"
     }
    },
    {
@@ -1166,32 +1166,32 @@
     "seuil": "<95.50",
     "signal": "Vert",
     "comm": "Trajectoire anticipée",
-    "src": "Yahoo ZQ=F · au 2026-12-23",
+    "src": "Yahoo ZQ=F · au 2026-12-24",
     "num": 95.6449966430664,
-    "asof": "2026-12-23",
+    "asof": "2026-12-24",
     "chg": {
-     "dir": "down",
-     "prev": "95.93",
-     "prev_num": 95.93250274658203,
-     "prev_asof": "2026-12-22"
+     "dir": "flat",
+     "prev": "95.64",
+     "prev_num": 95.6449966430664,
+     "prev_asof": "2026-12-23"
     }
    }
   ],
   "CRÉDIT / LIQUIDITÉ": [
    {
     "ind": "Spread papier commercial 3M - T-bill (bps)",
-    "val": "3",
+    "val": "5",
     "seuil": ">50bps",
     "signal": "Vert",
     "comm": "Stress de financement court terme (remplace le TED)",
-    "src": "FRED DCPF3M - DTB3 (bps) · au 2026-12-17",
-    "num": 3.000000000000025,
-    "asof": "2026-12-17",
+    "src": "FRED DCPF3M - DTB3 (bps) · au 2026-12-22",
+    "num": 4.999999999999982,
+    "asof": "2026-12-22",
     "chg": {
-     "dir": "down",
-     "prev": "8",
-     "prev_num": 8.000000000000007,
-     "prev_asof": "2026-12-16"
+     "dir": "up",
+     "prev": "3",
+     "prev_num": 3.000000000000025,
+     "prev_asof": "2026-12-17"
     }
    },
    {
@@ -1230,66 +1230,66 @@
   "GÉOPOLITIQUE": [
    {
     "ind": "VIX (Volatilité implicite US)",
-    "val": "16.14",
+    "val": "15.68",
     "seuil": ">30",
     "signal": "Vert",
     "comm": "Volatilité implicite",
-    "src": "Yahoo ^VIX · au 2026-12-23",
-    "num": 16.139999389648438,
-    "asof": "2026-12-23",
+    "src": "Yahoo ^VIX · au 2026-12-24",
+    "num": 15.680000305175781,
+    "asof": "2026-12-24",
     "chg": {
-     "dir": "down",
-     "prev": "17.00",
-     "prev_num": 17.0,
-     "prev_asof": "2026-12-22"
+     "dir": "flat",
+     "prev": "15.68",
+     "prev_num": 15.680000305175781,
+     "prev_asof": "2026-12-23"
     }
    },
    {
     "ind": "Prix pétrole Brent",
-    "val": "88.53",
+    "val": "88.37",
     "seuil": ">$80",
     "signal": "Jaune",
     "comm": "Choc pétrolier",
-    "src": "Yahoo BZ=F · au 2026-12-23",
-    "num": 88.52999877929688,
-    "asof": "2026-12-23",
+    "src": "Yahoo BZ=F · au 2026-12-24",
+    "num": 88.37000274658203,
+    "asof": "2026-12-24",
     "chg": {
-     "dir": "down",
-     "prev": "93.90",
-     "prev_num": 93.9000015258789,
-     "prev_asof": "2026-12-22"
+     "dir": "flat",
+     "prev": "88.37",
+     "prev_num": 88.37000274658203,
+     "prev_asof": "2026-12-23"
     }
    },
    {
     "ind": "USD Index (DXY)",
-    "val": "106.3",
+    "val": "106.2",
     "seuil": ">110",
     "signal": "Jaune",
     "comm": "Force dollar",
-    "src": "Yahoo DXY · au 2026-12-23",
-    "num": 106.30899810791016,
-    "asof": "2026-12-23",
+    "src": "Yahoo DXY · au 2026-12-24",
+    "num": 106.22000122070312,
+    "asof": "2026-12-24",
     "chg": {
-     "dir": "up",
+     "dir": "flat",
      "prev": "106.2",
-     "prev_num": 106.16000366210938,
-     "prev_asof": "2026-12-22"
+     "prev_num": 106.22000122070312,
+     "prev_asof": "2026-12-23"
     }
    },
    {
     "ind": "USD/CNY",
-    "val": "6.695",
+    "val": "6.69",
     "seuil": ">7.5",
     "signal": "Vert",
     "comm": "Tensions Chine",
-    "src": "Yahoo CNY=X · au 2026-12-23",
-    "num": 6.694900035858154,
-    "asof": "2026-12-23",
+    "src": "Yahoo CNY=X · au 2026-12-24",
+    "num": 6.690199851989746,
+    "asof": "2026-12-24",
     "chg": {
      "dir": "down",
      "prev": "6.705",
      "prev_num": 6.7052001953125,
-     "prev_asof": "2026-12-22"
+     "prev_asof": "2026-12-23"
     }
    }
   ],
@@ -1316,14 +1316,14 @@
     "seuil": "<0.70",
     "signal": "Rouge",
     "comm": "Faiblesse dollar canadien",
-    "src": "Yahoo CAD=X · au 2026-12-23",
-    "num": 0.696378835170825,
-    "asof": "2026-12-23",
+    "src": "Yahoo CAD=X · au 2026-12-24",
+    "num": 0.696490368073628,
+    "asof": "2026-12-24",
     "chg": {
-     "dir": "flat",
-     "prev": "0.696",
-     "prev_num": 0.6961848796250966,
-     "prev_asof": "2026-12-22"
+     "dir": "down",
+     "prev": "0.697",
+     "prev_num": 0.6972042374445011,
+     "prev_asof": "2026-12-23"
     }
    },
    {
@@ -1338,17 +1338,17 @@
    },
    {
     "ind": "Indice TSX vs S&P 500 (rel perf)",
-    "val": "3.759",
+    "val": "3.447",
     "seuil": "<-10%",
     "signal": "Vert",
     "comm": "Sous-performance Canada",
-    "src": "Yahoo ^GSPTSE - ^GSPC · au 2026-12-23",
-    "num": 3.759405126964354,
-    "asof": "2026-12-23",
+    "src": "Yahoo ^GSPTSE - ^GSPC · au 2026-12-24",
+    "num": 3.446921083036324,
+    "asof": "2026-12-24",
     "chg": {
-     "dir": "up",
-     "prev": "3.312",
-     "prev_num": 3.311556245085634,
+     "dir": "down",
+     "prev": "3.759",
+     "prev_num": 3.759405126964354,
      "prev_asof": "2026-12-23"
     }
    }
@@ -1555,31 +1555,31 @@
     "seuil": ">0.72",
     "signal": "Rouge",
     "comm": "Faiblesse CAD pression sur importations",
-    "src": "Yahoo CAD=X · au 2026-12-23",
-    "num": 0.696378835170825,
-    "asof": "2026-12-23",
+    "src": "Yahoo CAD=X · au 2026-12-24",
+    "num": 0.696490368073628,
+    "asof": "2026-12-24",
     "chg": {
-     "dir": "flat",
-     "prev": "0.696",
-     "prev_num": 0.6961848796250966,
-     "prev_asof": "2026-12-22"
+     "dir": "down",
+     "prev": "0.697",
+     "prev_num": 0.6972042374445011,
+     "prev_asof": "2026-12-23"
     }
    }
   ],
   "LOGEMENT": [
    {
     "ind": "S&P/TSX REIT (XRE YTD%) - proxy logement",
-    "val": "9.166",
+    "val": "9.268",
     "seuil": ">0%",
     "signal": "Vert",
     "comm": "iShares XRE",
-    "src": "Yahoo XRE.TO · au 2026-12-23",
-    "num": 9.16644022346167,
-    "asof": "2026-12-23",
+    "src": "Yahoo XRE.TO · au 2026-12-24",
+    "num": 9.267547355557992,
+    "asof": "2026-12-24",
     "chg": {
      "dir": "up",
-     "prev": "8.661",
-     "prev_num": 8.660891706020223,
+     "prev": "9.166",
+     "prev_num": 9.16644022346167,
      "prev_asof": "2026-12-23"
     }
    },
@@ -1642,33 +1642,33 @@
   "MARCHÉS CA": [
    {
     "ind": "TSX Composite (niveau)",
-    "val": "35 221",
+    "val": "35 275",
     "seuil": "Au-dessus MA200",
     "signal": "Vert",
     "comm": "S&P/TSX Composite",
-    "src": "Yahoo ^GSPTSE · au 2026-12-23",
-    "num": 35220.921875,
-    "asof": "2026-12-23",
+    "src": "Yahoo ^GSPTSE · au 2026-12-24",
+    "num": 35274.83984375,
+    "asof": "2026-12-24",
     "chg": {
-     "dir": "up",
-     "prev": "34 957",
-     "prev_num": 34956.6015625,
-     "prev_asof": "2026-12-22"
+     "dir": "flat",
+     "prev": "35 275",
+     "prev_num": 35274.83984375,
+     "prev_asof": "2026-12-23"
     }
    },
    {
     "ind": "TSX Composite (YTD%)",
-    "val": "11.06",
+    "val": "11.23",
     "seuil": ">5%",
     "signal": "Vert",
     "comm": "Performance YTD",
-    "src": "Yahoo ^GSPTSE · au 2026-12-23",
-    "num": 11.06216104325972,
-    "asof": "2026-12-23",
+    "src": "Yahoo ^GSPTSE · au 2026-12-24",
+    "num": 11.232180617128073,
+    "asof": "2026-12-24",
     "chg": {
      "dir": "up",
-     "prev": "10.21",
-     "prev_num": 10.214920852765852,
+     "prev": "11.06",
+     "prev_num": 11.06216104325972,
      "prev_asof": "2026-12-23"
     }
    },
@@ -1685,65 +1685,65 @@
    },
    {
     "ind": "Perf TSX vs S&P 500 (YTD)",
-    "val": "3.759",
+    "val": "3.447",
     "seuil": ">-5%",
     "signal": "Vert",
     "comm": "Surperformance/sous-perf relative",
-    "src": "Yahoo ^GSPTSE - ^GSPC · au 2026-12-23",
-    "num": 3.759405126964354,
-    "asof": "2026-12-23",
+    "src": "Yahoo ^GSPTSE - ^GSPC · au 2026-12-24",
+    "num": 3.446921083036324,
+    "asof": "2026-12-24",
     "chg": {
-     "dir": "up",
-     "prev": "3.312",
-     "prev_num": 3.311556245085634,
+     "dir": "down",
+     "prev": "3.759",
+     "prev_num": 3.759405126964354,
      "prev_asof": "2026-12-23"
     }
    },
    {
     "ind": "Perf Banques CA (ZEB YTD)",
-    "val": "19.89",
+    "val": "21.05",
     "seuil": ">0%",
     "signal": "Vert",
     "comm": "BMO Equal Weight Banks (proxy S&P/TSX Banks)",
-    "src": "Yahoo ZEB.TO · au 2026-12-23 · ⚠ non rafraîchi",
-    "num": 19.89265510376701,
-    "asof": "2026-12-23",
+    "src": "Yahoo ZEB.TO · au 2026-12-24",
+    "num": 21.051895969802015,
+    "asof": "2026-12-24",
     "chg": {
      "dir": "up",
-     "prev": "19.30",
-     "prev_num": 19.295468213818225,
-     "prev_asof": "2026-12-22"
+     "prev": "19.89",
+     "prev_num": 19.89265510376701,
+     "prev_asof": "2026-12-23"
     }
    },
    {
     "ind": "Perf Énergie CA (XEG YTD)",
-    "val": "46.14",
+    "val": "45.56",
     "seuil": ">0%",
     "signal": "Vert",
     "comm": "iShares S&P/TSX Capped Energy",
-    "src": "Yahoo XEG.TO · au 2026-12-23",
-    "num": 46.14133264582922,
-    "asof": "2026-12-23",
+    "src": "Yahoo XEG.TO · au 2026-12-24",
+    "num": 45.55824827997594,
+    "asof": "2026-12-24",
     "chg": {
-     "dir": "up",
-     "prev": "45.88",
-     "prev_num": 45.87629981245291,
+     "dir": "down",
+     "prev": "46.14",
+     "prev_num": 46.14133264582922,
      "prev_asof": "2026-12-23"
     }
    },
    {
     "ind": "Perf Matériaux CA (XMA YTD)",
-    "val": "-3.674",
+    "val": "-2.927",
     "seuil": ">0%",
     "signal": "Rouge",
     "comm": "iShares S&P/TSX Capped Materials",
-    "src": "Yahoo XMA.TO · au 2026-12-23",
-    "num": -3.6740294457870637,
-    "asof": "2026-12-23",
+    "src": "Yahoo XMA.TO · au 2026-12-24",
+    "num": -2.927331327510907,
+    "asof": "2026-12-24",
     "chg": {
      "dir": "up",
-     "prev": "-4.349",
-     "prev_num": -4.348503650423119,
+     "prev": "-3.674",
+     "prev_num": -3.6740294457870637,
      "prev_asof": "2026-12-23"
     }
    }
