@@ -855,7 +855,7 @@ if not st.session_state.get("_fresh_load_done"):
     _clear_live_caches()
     st.session_state["_fresh_load_done"] = True
 
-tab1, tab2, tab3 = st.tabs(["📊 Market Turbulence Dashboard", "🏦 Fondaction Snapshot", "🛢️ Oil & LNG"])
+tab1, tab2, tab3, tab4 = st.tabs(["📊 Market Turbulence Dashboard", "🏦 Fondaction Snapshot", "🛢️ Oil & LNG", "🖥️ Launchpad"])
 
 with tab1:
     _rc1, _rc2 = st.columns([6, 1])
@@ -1013,3 +1013,10 @@ with tab3:
     )
     html_oil = html_oil.replace("</head>", oil_inject + "</head>")
     components.html(html_oil, height=1400, scrolling=True)
+
+
+with tab4:
+    # Self-contained Bloomberg-style launchpad: TradingView widgets + Investing.com
+    # quotes are fetched client-side by the page itself, so nothing to preload here.
+    html_lp = (TEMPLATE_DIR / "launchpad.html").read_text(encoding="utf-8")
+    components.html(html_lp, height=1150, scrolling=True)
